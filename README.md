@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://kavach.dualmindlab.tech"><b>Live site</b></a> ·
   <a href="https://kavach.dualmindlab.tech/dashboard/?demo=demo1"><b>Watch a recorded live run</b></a> ·
+  <a href="https://youtu.be/ZI6KTaSdtDo"><b>Watch the film</b></a> ·
   <a href="https://kavach.dualmindlab.tech/docs">Docs</a> ·
   <a href="docs/Kavach-Audit-Report.pdf">Audit report (PDF)</a>
 </p>
@@ -18,6 +19,8 @@
   <img src="https://img.shields.io/badge/track-Security%20(Attack%20%26%20Defend)-0b6e7f" alt="Security track">
   <img src="https://img.shields.io/badge/agents-Lyzr-1f7a4d" alt="Agents on Lyzr">
   <img src="https://img.shields.io/badge/room-Band-1f7a4d" alt="Room on Band">
+  <img src="https://img.shields.io/badge/sandbox-Agent37%20(run%2010)-1f7a4d" alt="Target in an Agent37 sandbox in recorded run 10">
+  <img src="https://img.shields.io/badge/playbooks-Finch%20%26%20AdaL%20skill%20packs-1f7a4d" alt="Playbooks as Finch-format skill packs and AdaL project skills">
   <img src="https://img.shields.io/badge/site-Cloudflare%20Workers-3a574c" alt="Site on Cloudflare Workers">
   <img src="https://img.shields.io/badge/release-v0.1.0--beta.1-b8860b" alt="Beta release v0.1.0-beta.1">
   <img src="https://img.shields.io/badge/license-MIT-3a574c" alt="MIT">

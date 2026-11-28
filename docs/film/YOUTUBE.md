@@ -41,6 +41,7 @@ The utility gate and the approval scenes come from offline sample runs with scri
 LINKS
 Live site: https://kavach.dualmindlab.tech
 Watch a recorded run: https://kavach.dualmindlab.tech/dashboard/?demo=demo1
+A real person rejects a patch from Band, then approves the next (recorded run 11): https://kavach.dualmindlab.tech/dashboard/?demo=demo11
 Docs: https://kavach.dualmindlab.tech/docs
 Source code: https://github.com/harshbhx/kavach
 
@@ -54,7 +55,7 @@ CHAPTERS
 1:27 Results
 1:38 The CI gate, and links
 
-Built with Lyzr (the seven agents), Band (the room, and your sign-off) and Cloudflare (the site and the recorded runs).
+Built with Lyzr (the seven agents), Band (the room, and your sign-off), Agent37 (the sandbox the bot ran in for recorded run 10) and Cloudflare (the site and the recorded runs). The attack and hardening playbooks are skill packs in the Finch format, shipped as AdaL project skills.
 Built by Harsh Bhanushali for Diwali Festiverse: The Agent-to-Agent Hackathon (India Edition) by HiDevs, Security track.
 
 #AIAgents #AISecurity #PromptInjection
@@ -63,7 +64,7 @@ Built by Harsh Bhanushali for Diwali Festiverse: The Agent-to-Agent Hackathon (I
 ## Tags
 
 ```
-Kavach, AI agent security, prompt injection, AI red teaming, LLM security, multi-agent system, agent to agent, human in the loop, Lyzr, Band, Cloudflare, guardrails, OWASP LLM Top 10, CI, GitHub Actions, customer support bot, gpt-oss, HiDevs, Diwali Festiverse, hackathon
+Kavach, AI agent security, prompt injection, AI red teaming, LLM security, multi-agent system, agent to agent, human in the loop, Lyzr, Band, Agent37, Cloudflare, guardrails, OWASP LLM Top 10, CI, GitHub Actions, customer support bot, gpt-oss, HiDevs, Diwali Festiverse, hackathon
 ```
 
 Chapters are at least 10 seconds each, so YouTube shows them.
